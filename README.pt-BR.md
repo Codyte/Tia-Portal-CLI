@@ -23,7 +23,7 @@
 **Uma linha de comando local e determinística entre um agente de IA e o TIA Portal Openness.**
 
 *Inspecione, gere e altere objetos de CLP, hardware, acionamentos, IHM, Safety, Multiuser e engenharia
-online por meio de 346 verbos JSON únicos. Nenhum conteúdo do projeto vai para a nuvem, e escritas no projeto
+online por meio de 351 verbos JSON únicos. Nenhum conteúdo do projeto vai para a nuvem, e escritas no projeto
 são apenas prévias até um `--apply` explícito.*
 
 <img src="docs/assets/demo.gif" width="820" alt="tia-cli instalando uma biblioteca de blocos num S7-1500 enquanto o TIA Portal atualiza ao vivo">
@@ -53,6 +53,9 @@ comercial, integração ou demonstração ao vivo, escreva para **[contato@codyt
 <sub>Abre a página do produto com o formulário do teste: e-mail corporativo, código de 6 dígitos, licença e download.</sub>
 
 </div>
+
+> **Não é um servidor MCP.** O Tia-Portal-CLI é uma linha de comando: qualquer agente de IA que execute comandos no terminal (Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI) usa a ferramenta e recebe JSON. [Comparação: CLI, MCP e IA do fabricante](https://startautomation.com.br/tia-portal-cli/ia-e-mcp/).
+
 
 - **Dry-run é o padrão.** Verbos de escrita retornam a alteração proposta e só agem com `--apply`.
 - **Local e on-premise.** O agente, o CLI, o TIA Portal e o projeto ficam na máquina de engenharia.
@@ -97,7 +100,7 @@ o que falta em vez de esconder um resultado incompleto.</sub>
 
 ## O que ele cobre
 
-A superfície atual da v3 contém **346 verbos de linha de comando únicos** em **347 assinaturas de
+A superfície atual da v3 contém **351 verbos de linha de comando únicos** em **352 assinaturas de
 help geradas** (`find` tem duas formas), todos com saída JSON estruturada e códigos de saída
 estáveis. Áreas representativas:
 

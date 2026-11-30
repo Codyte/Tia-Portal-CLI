@@ -7,7 +7,7 @@
 **A local, deterministic command line between an AI agent and TIA Portal Openness.**
 
 *Inspect, generate and change PLC, hardware, drive, HMI, Safety, Multiuser and online engineering
-objects through 346 unique JSON verbs. Nothing is sent to a cloud service, and project writes are previews
+objects through 351 unique JSON verbs. Nothing is sent to a cloud service, and project writes are previews
 until an explicit `--apply`.*
 
 <img src="docs/assets/demo.gif" width="820" alt="tia-cli installing a block library on an S7-1500 while TIA Portal updates live">
@@ -37,6 +37,9 @@ integration work or a live demo, write to **[contato@codyte.com](mailto:contato@
 <sub>Opens the product page with the trial form: corporate email, 6-digit code, licence and download.</sub>
 
 </div>
+
+> **Not an MCP server.** Tia-Portal-CLI is a command line: any AI agent that runs terminal commands (Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI) drives it and reads JSON back. [CLI vs MCP vs vendor AI, compared](https://startautomation.com.br/tia-portal-cli/ia-e-mcp/) (in Portuguese).
+
 
 - **Dry-run is the default.** Write verbs return the proposed change and act only with `--apply`.
 - **Local and on-premise.** The agent, CLI, TIA Portal and project stay on the engineering machine.
@@ -81,7 +84,7 @@ is missing instead of hiding an incomplete result.</sub>
 
 ## What it covers
 
-The current v3 surface contains **346 unique command-line verbs** across **347 generated help
+The current v3 surface contains **351 unique command-line verbs** across **352 generated help
 signatures** (`find` has two forms), all with structured JSON output and stable exit codes.
 Representative areas:
 

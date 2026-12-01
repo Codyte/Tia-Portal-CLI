@@ -10,6 +10,16 @@
 objects through 351 unique JSON verbs. Nothing is sent to a cloud service, and project writes are previews
 until an explicit `--apply`.*
 
+## Quick start
+
+Needs Windows x64, TIA Portal V19–V21 with Openness, your user in the `Siemens TIA Openness` group, and Python 3. Get the free 14-day trial licence on the [product page](https://startautomation.com.br/tia-portal-cli/) (leave `tia.lic` in Downloads), then in PowerShell:
+
+```powershell
+irm https://startautomation.com.br/tia-portal-cli/install.ps1 | iex   # install
+tia env     # first result: Portal, products and options on this PC
+tia tree    # with a test project open: compact PLC map, read-only
+```
+
 <img src="docs/assets/demo.gif" width="820" alt="tia-cli installing a block library on an S7-1500 while TIA Portal updates live">
 
 ![Product line](https://img.shields.io/badge/product-v3-blue)

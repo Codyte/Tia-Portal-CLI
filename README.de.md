@@ -26,6 +26,16 @@
 eindeutigen JSON-Verben prüfen, erzeugen und ändern. Es werden keine Daten an einen Cloud-Dienst gesendet, und
 Projektänderungen bleiben Vorschauen, bis `--apply` ausdrücklich angegeben wird.*
 
+## Schnellstart
+
+Voraussetzungen: Windows x64, TIA Portal V19–V21 mit Openness, Ihr Benutzer in der Gruppe `Siemens TIA Openness` und Python 3. Die kostenlose 14-Tage-Testlizenz gibt es auf der [Produktseite](https://startautomation.com.br/tia-portal-cli/) (`tia.lic` im Download-Ordner lassen), dann in PowerShell:
+
+```powershell
+irm https://startautomation.com.br/tia-portal-cli/install.ps1 | iex   # Installation
+tia env     # erstes Ergebnis: Portal, Produkte und Optionen auf diesem PC
+tia tree    # mit geöffnetem Testprojekt: kompakte PLC-Übersicht, nur lesend
+```
+
 <img src="docs/assets/demo.gif" width="820" alt="tia-cli installiert eine Bausteinbibliothek auf einer S7-1500, während TIA Portal live aktualisiert wird">
 
 ![Produktlinie](https://img.shields.io/badge/produkt-v3-blue)

@@ -26,6 +26,16 @@
 online por meio de 351 verbos JSON únicos. Nenhum conteúdo do projeto vai para a nuvem, e escritas no projeto
 são apenas prévias até um `--apply` explícito.*
 
+## Início rápido
+
+Requer Windows x64, TIA Portal V19–V21 com Openness, seu usuário no grupo `Siemens TIA Openness` e Python 3. Pegue a licença trial grátis de 14 dias na [página do produto](https://startautomation.com.br/tia-portal-cli/) (deixe o `tia.lic` em Downloads) e, no PowerShell:
+
+```powershell
+irm https://startautomation.com.br/tia-portal-cli/install.ps1 | iex   # instala
+tia env     # primeiro resultado: Portal, produtos e opcionais deste PC
+tia tree    # com um projeto de teste aberto: mapa compacto do CLP, só leitura
+```
+
 <img src="docs/assets/demo.gif" width="820" alt="tia-cli instalando uma biblioteca de blocos num S7-1500 enquanto o TIA Portal atualiza ao vivo">
 
 ![Linha de produto](https://img.shields.io/badge/produto-v3-blue)

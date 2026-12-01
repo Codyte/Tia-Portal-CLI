@@ -40,7 +40,7 @@ def validate(root: Path) -> list[str]:
 
         text = path.read_text(encoding="utf-8")
         checks = (
-            (re.search(r"\b346\b[\s\S]{0,180}\b347\b", text), "346 unique verbs / 347 help signatures"),
+            (re.search(r"\b356\b[\s\S]{0,180}\b357\b", text), "356 unique verbs / 357 help signatures"),
             (re.search(r"\bv3\b", text, re.IGNORECASE), "v3 product line"),
             (all(version in text for version in ("V19", "V20", "V21")), "TIA Portal V19, V20 and V21 support"),
             ("Codyte" in text, "Codyte showcase stewardship"),
@@ -55,8 +55,8 @@ def validate(root: Path) -> list[str]:
         snapshot = text[date.start() : date.start() + 700] if date else ""
         if not re.search(r"\b230\b[\s\S]*\b100\b[\s\S]*\b43\b[\s\S]*\b41\b[\s\S]*\b16\b", snapshot):
             errors.append(f"{relative}: missing canonical 2026-10-19 validation snapshot")
-        if re.search(r"\b348\b", text):
-            errors.append(f"{relative}: stale 348 count")
+        if re.search(r"\b358\b", text):
+            errors.append(f"{relative}: stale 358 count")
 
     return errors
 

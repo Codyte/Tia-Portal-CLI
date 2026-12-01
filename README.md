@@ -7,7 +7,7 @@
 **A local, deterministic command line between an AI agent and TIA Portal Openness.**
 
 *Inspect, generate and change PLC, hardware, drive, HMI, Safety, Multiuser and online engineering
-objects through 351 unique JSON verbs. Nothing is sent to a cloud service, and project writes are previews
+objects through 356 unique JSON verbs. Nothing is sent to a cloud service, and project writes are previews
 until an explicit `--apply`.*
 
 ## Quick start
@@ -94,7 +94,7 @@ is missing instead of hiding an incomplete result.</sub>
 
 ## What it covers
 
-The current v3 surface contains **351 unique command-line verbs** across **352 generated help
+The current v3 surface contains **356 unique command-line verbs** across **357 generated help
 signatures** (`find` has two forms), all with structured JSON output and stable exit codes.
 Representative areas:
 

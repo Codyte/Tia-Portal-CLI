@@ -24,7 +24,7 @@ identify **START Automação Industrial Ltda.** as the supplier and licensor.
 
 ## Operating contract
 
-- 346 unique verbs across 347 generated help signatures (`find` has two forms), with JSON output
+- 356 unique verbs across 357 generated help signatures (`find` has two forms), with JSON output
   and stable exit codes.
 - Windows x64; TIA Portal V19, V20 and V21 workers built against the locally installed PublicAPI.
 - Read and diagnostic commands do not mutate the open project.

@@ -22,7 +22,7 @@
 
 **Eine lokale, deterministische Kommandozeile zwischen einem KI-Agenten und TIA Portal Openness.**
 
-*PLC-, Hardware-, Antriebs-, HMI-, Safety-, Multiuser- und Online-Engineering-Objekte mit 346
+*PLC-, Hardware-, Antriebs-, HMI-, Safety-, Multiuser- und Online-Engineering-Objekte mit 356
 eindeutigen JSON-Verben prüfen, erzeugen und ändern. Es werden keine Daten an einen Cloud-Dienst gesendet, und
 Projektänderungen bleiben Vorschauen, bis `--apply` ausdrücklich angegeben wird.*
 
@@ -109,7 +109,7 @@ die CLI meldet die fehlenden Angaben, statt ein unvollständiges Ergebnis zu ver
 
 ## Funktionsumfang
 
-Die aktuelle v3-Oberfläche umfasst **346 eindeutige Kommandozeilen-Verben** in **347 generierten
+Die aktuelle v3-Oberfläche umfasst **356 eindeutige Kommandozeilen-Verben** in **357 generierten
 Help-Signaturen** (`find` hat zwei Formen), alle mit strukturierter JSON-Ausgabe und stabilen
 Exitcodes. Repräsentative Bereiche:
 

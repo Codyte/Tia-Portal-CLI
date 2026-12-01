@@ -15,7 +15,7 @@ safely on a copy of your real project?
 The public showcase is maintained under Codyte. The commercial package and licence identify
 **START Automação Industrial Ltda.** as the supplier and licensor.
 
-The evidenced v3 surface contains **346 unique command-line verbs** across **347 generated help
+The evidenced v3 surface contains **356 unique command-line verbs** across **357 generated help
 signatures** (`find` has two forms). The validation snapshot dated 2026-10-19 records 230 verbs with
 successful live V21 evidence, 100 write verbs with V21 preview evidence, 43 with direct V19 evidence,
 41 with direct V20 evidence and 16 with no recorded live evidence; version counts overlap.

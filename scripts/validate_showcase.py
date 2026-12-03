@@ -40,7 +40,7 @@ def validate(root: Path) -> list[str]:
 
         text = path.read_text(encoding="utf-8")
         checks = (
-            (re.search(r"\b356\b[\s\S]{0,180}\b357\b", text), "356 unique verbs / 357 help signatures"),
+            (re.search(r"\b371\b[\s\S]{0,180}\b372\b", text), "371 unique verbs / 372 help signatures"),
             (re.search(r"\bv3\b", text, re.IGNORECASE), "v3 product line"),
             (all(version in text for version in ("V19", "V20", "V21")), "TIA Portal V19, V20 and V21 support"),
             ("Codyte" in text, "Codyte showcase stewardship"),

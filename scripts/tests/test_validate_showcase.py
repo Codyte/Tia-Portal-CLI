@@ -29,7 +29,7 @@ class ValidateShowcaseTests(unittest.TestCase):
 
     def test_changed_fact_is_rejected(self) -> None:
         cases = (
-            ("356", "358"),
+            ("371", "358"),
             ("v3", "v4"),
             ("V19", "V18"),
             ("2026-10-19", "2026-10-18"),

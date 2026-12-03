@@ -23,7 +23,7 @@
 **Uma linha de comando local e determinística entre um agente de IA e o TIA Portal Openness.**
 
 *Inspecione, gere e altere objetos de CLP, hardware, acionamentos, IHM, Safety, Multiuser e engenharia
-online por meio de 356 verbos JSON únicos. Nenhum conteúdo do projeto vai para a nuvem, e escritas no projeto
+online por meio de 371 verbos JSON únicos. Nenhum conteúdo do projeto vai para a nuvem, e escritas no projeto
 são apenas prévias até um `--apply` explícito.*
 
 ## Início rápido
@@ -110,7 +110,7 @@ o que falta em vez de esconder um resultado incompleto.</sub>
 
 ## O que ele cobre
 
-A superfície atual da v3 contém **356 verbos de linha de comando únicos** em **357 assinaturas de
+A superfície atual da v3 contém **371 verbos de linha de comando únicos** em **372 assinaturas de
 help geradas** (`find` tem duas formas), todos com saída JSON estruturada e códigos de saída
 estáveis. Áreas representativas:
 

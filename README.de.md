@@ -225,6 +225,21 @@ Das angehängte Paket ist **nicht** AGPL: es gilt die darin enthaltene `LICENSE.
 2.1 sagt, welche ihrer Dateien hier auch unter der AGPL veröffentlicht sind. Der Quellcode in diesem
 Repository bleibt AGPL-3.0.
 
+## Technische Dokumentation
+
+Referenzhandbücher und Spezifikationen aus dem offiziellen Paket:
+
+- [CLI-Verbreferenz](docs/VERBS.md) — vollständiger Befehls- und Flag-Katalog
+- [Agenten-Betriebshandbuch](docs/AGENTS.md) — Workflows, Sicherheitsregeln und JSON-Verträge für KI-Agenten
+- [Skill-Übersicht](docs/SKILL.md) — Skill-Auslöser, Einrichtung und Betriebsinvarianten
+- [Verb-Abdeckungsmatrix](docs/COBERTURA.md) — Live-Verifikationsstatus in TIA Portal V19/V20/V21 je Verb
+- [Generator-Konfigurationsschemas](docs/CONFIGS.md) — JSON-Schemas für `--config`-Generatoren
+- [Benchmarks](docs/BENCHMARKS.md) — gemessene Laufzeiten und Ausgabevolumen
+- [Installationshandbuch](docs/INSTALL.md) — Schritt-für-Schritt-Installation des kommerziellen Pakets
+- [EULA](docs/EULA.md) — kommerzielle Endbenutzer-Lizenzvereinbarung
+- [Installations- und Wiederherstellungsreferenz](references/installation.md) — Voraussetzungen, PATH und Wiederherstellung
+- [Openness-Gruppenreferenz](references/openness-group.md) — Einrichtung der Windows-Gruppe `Siemens TIA Openness`
+
 ## Zugang und Lizenzierung
 
 Die aktuelle Produktlinie ist **v3**. Der genaue Evaluierungs- oder kommerzielle Build wird durch

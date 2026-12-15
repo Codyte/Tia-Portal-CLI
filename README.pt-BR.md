@@ -222,6 +222,21 @@ O pacote anexado **não** é AGPL: vale o `LICENSE.md` que vai dentro dele, e a 
 diz quais dos seus arquivos também são publicados aqui sob a AGPL. O código deste repositório segue
 AGPL-3.0.
 
+## Documentação Técnica
+
+Manuais de referência e especificações espelhados do pacote oficial:
+
+- [Referência de Verbos da CLI](docs/VERBS.md) — catálogo completo de comandos e flags
+- [Manual de Operação para Agentes](docs/AGENTS.md) — fluxos, regras de segurança e contratos JSON para agentes de IA
+- [Visão Geral da Skill](docs/SKILL.md) — gatilho da skill, instalação e invariantes de operação
+- [Matriz de Cobertura de Verbos](docs/COBERTURA.md) — evidência de verificação em TIA Portal V19/V20/V21 por verbo
+- [Schemas de Configuração dos Geradores](docs/CONFIGS.md) — schemas JSON para `--config`
+- [Benchmarks](docs/BENCHMARKS.md) — latência medida em execução real e volume de saída
+- [Guia de Instalação](docs/INSTALL.md) — passo a passo de instalação do pacote comercial
+- [EULA](docs/EULA.md) — contrato de licença comercial de uso
+- [Referência de Instalação e Recuperação](references/installation.md) — pré-requisitos, PATH e recuperação
+- [Referência do Grupo Openness](references/openness-group.md) — configuração do grupo Windows `Siemens TIA Openness`
+
 ## Acesso e licenciamento
 
 A linha atual do produto é a **v3**. O build exato de avaliação ou comercial é identificado por

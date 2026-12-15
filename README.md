@@ -207,6 +207,21 @@ The attached package is **not** AGPL: the `LICENSE.md` inside it governs it, and
 which of its files are also published here under the AGPL. The source in this repository stays
 AGPL-3.0.
 
+## Technical Documentation
+
+Reference manuals and specifications mirrored from the official package:
+
+- [CLI Verb Reference](docs/VERBS.md) — complete command catalog and flags
+- [Agent Operating Manual](docs/AGENTS.md) — workflows, safety rules, and JSON contracts for AI agents
+- [Skill Overview](docs/SKILL.md) — agent skill trigger, setup, and operating invariants
+- [Verb Coverage Matrix](docs/COBERTURA.md) — live Portal V19/V20/V21 verification status per verb
+- [Generator Config Schemas](docs/CONFIGS.md) — JSON schemas for `--config` generators
+- [Benchmarks](docs/BENCHMARKS.md) — measured wall-clock latency and output volume
+- [Installation Runbook](docs/INSTALL.md) — step-by-step commercial package installation
+- [EULA](docs/EULA.md) — commercial end-user licence agreement
+- [Installation & Recovery Reference](references/installation.md) — prerequisites, PATH setup, and recovery
+- [Openness Group Reference](references/openness-group.md) — `Siemens TIA Openness` Windows group setup
+
 ## Access and licensing
 
 The current product line is **v3**. The exact evaluation or commercial build is identified by

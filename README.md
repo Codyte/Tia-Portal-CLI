@@ -221,6 +221,7 @@ Reference manuals and specifications mirrored from the official package:
 - [EULA](docs/EULA.md) — commercial end-user licence agreement
 - [Installation & Recovery Reference](references/installation.md) — prerequisites, PATH setup, and recovery
 - [Openness Group Reference](references/openness-group.md) — `Siemens TIA Openness` Windows group setup
+- [Awesome PLC Skills](https://github.com/Codyte/awesome-plc-skills) — curated directory of AI agent skills, deterministic CLIs, MCP bridges, and protocol gateways for PLC, HMI, and industrial automation engineering
 
 ## Access and licensing
 

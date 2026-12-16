@@ -236,6 +236,7 @@ Manuais de referência e especificações espelhados do pacote oficial:
 - [EULA](docs/EULA.md) — contrato de licença comercial de uso
 - [Referência de Instalação e Recuperação](references/installation.md) — pré-requisitos, PATH e recuperação
 - [Referência do Grupo Openness](references/openness-group.md) — configuração do grupo Windows `Siemens TIA Openness`
+- [Awesome PLC Skills](https://github.com/Codyte/awesome-plc-skills) — lista curada de skills para agentes de IA, CLIs determinísticas, pontes MCP e gateways de protocolo para engenharia de CLP, IHM e automação industrial
 
 ## Acesso e licenciamento
 

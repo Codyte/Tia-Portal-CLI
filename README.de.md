@@ -239,6 +239,7 @@ Referenzhandbücher und Spezifikationen aus dem offiziellen Paket:
 - [EULA](docs/EULA.md) — kommerzielle Endbenutzer-Lizenzvereinbarung
 - [Installations- und Wiederherstellungsreferenz](references/installation.md) — Voraussetzungen, PATH und Wiederherstellung
 - [Openness-Gruppenreferenz](references/openness-group.md) — Einrichtung der Windows-Gruppe `Siemens TIA Openness`
+- [Awesome PLC Skills](https://github.com/Codyte/awesome-plc-skills) — kuratierte Sammlung von KI-Agenten-Skills, deterministischen CLIs, MCP-Bridges und Protokoll-Gateways für SPS-, HMI- und Industrieautomatisierung
 
 ## Zugang und Lizenzierung
 

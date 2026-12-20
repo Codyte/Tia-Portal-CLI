@@ -27,7 +27,7 @@
 
 # AGENTS.md — driving `tia` from an AI agent
 
-`tia` is a CLI over the Siemens TIA Portal Openness API: 388 verbs, JSON in and JSON out, meant to
+`tia` is a CLI over the Siemens TIA Portal Openness API: 389 verbs, JSON in and JSON out, meant to
 be called by an agent. There is no library to bind and no server to run — spawn the process, read
 stdout. Any host that can run a shell command can drive it. The CLI opens no connection to the
 internet: telemetry is local only (`workspace/telemetry`, off with `TIA_TELEMETRY=0`), and the only
@@ -794,7 +794,7 @@ the shim refuses to run from that folder (JSON exit 2 naming the active `TIA_CLI
 | Need | Where |
 |---|---|
 | install, update, move or recover the CLI | `references/installation.md` — W10/W11 and V19–V21 runbook covering source/release, multiple majors, and agent hosts |
-| signatures of all 388 verbs | `docs/VERBS.md` (~90 lines, generated from the help) |
+| signatures of all 389 verbs | `docs/VERBS.md` (~90 lines, generated from the help) |
 | **what to study before acting** | `python scripts/tia-help.py --study "topic"` — first stop for every engineering task; runs with the Portal closed |
 | **cost, edge case and measured trap of a verb** | `docs/OPERACAO.md` — 11 sections with a NAV INDEX; read the section, not the file. **Check here before saying a verb cannot do X**: nearly every refusal is documented with the measurement behind it |
 | **what the API does NOT do** | `docs/LIMITES.md` — API limit vs. repository decision vs. missing DLL, each with evidence and an exit path. **Read before probing an API that "should exist."** |

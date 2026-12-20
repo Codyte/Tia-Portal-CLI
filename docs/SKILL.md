@@ -1,7 +1,7 @@
 ---
 name: tia
 description: >-
-  Drive Siemens TIA Portal from the command line through Openness — the `tia` CLI provides 388
+  Drive Siemens TIA Portal from the command line through Openness — the `tia` CLI provides 389
   verbs with JSON input and output to read projects, export/import blocks, manage tags and
   hardware, compile, replicate drive/alarm/instrument FCs, build WinCC Unified multi-screen HMIs
   and Dynamic SVG widgets (`hmi-build.py`, `svghmi-pack.py`, `unified-screen-gen.py`,

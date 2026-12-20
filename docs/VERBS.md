@@ -12,24 +12,24 @@
 <!--   L84     392B  update -->
 <!--   L87     2.5K  session -->
 <!--   L100     35K  read -->
-<!--   L228    2.6K  structure -->
-<!--   L243     14K  hardware -->
-<!--   L291    2.4K  security -->
-<!--   L298    2.8K  safety -->
-<!--   L312    9.5K  unified -->
-<!--   L340     21K  write -->
-<!--   L389    7.2K  library -->
-<!--   L415    3.7K  multiuser -->
-<!--   L429    338B  bulk -->
-<!--   L434    3.1K  batch -->
-<!--   L437    4.5K  online -->
-<!--   L448    4.0K  sim -->
-<!--   L455    1.8K  runtime -->
-<!--   L462    2.1K  classic-runtime -->
-<!--   L471    1.4K  opcua-client -->
-<!--   L477    1.3K  plc-web -->
-<!--   L483    138B  meta -->
-<!--   L486    2.4K  notas -->
+<!--   L231    2.6K  structure -->
+<!--   L246     14K  hardware -->
+<!--   L294    2.4K  security -->
+<!--   L301    2.8K  safety -->
+<!--   L315    9.5K  unified -->
+<!--   L343     21K  write -->
+<!--   L392    7.2K  library -->
+<!--   L418    3.7K  multiuser -->
+<!--   L432    338B  bulk -->
+<!--   L437    3.1K  batch -->
+<!--   L440    4.5K  online -->
+<!--   L451    4.0K  sim -->
+<!--   L458    1.8K  runtime -->
+<!--   L465    2.1K  classic-runtime -->
+<!--   L474    1.4K  opcua-client -->
+<!--   L480    1.3K  plc-web -->
+<!--   L486    138B  meta -->
+<!--   L489    2.4K  notas -->
 <!-- ======================= END NAV INDEX ======================= -->
 
 # Verbos do `tia` (gerado por `scripts/gen-verbs.ps1` — nao editar a mao)
@@ -133,6 +133,7 @@
 - `export-hmi-object --kind textlist|cycle|connection --name X | --like PATTERN | --all [--device X] [--out DIR]  (SimaticML of one or more classic HMI text lists, cycles or connections; --like accepts * and ? wildcards, --all exports every object of that kind; list-hmi gives the names. graphiclist is refused: its Export crashes the Portal; without --out goes to workspace/exports/<device>/)`
 - `import-hmi-object --kind textlist|cycle|connection --file F.xml [--device X] [--replace OLD=NEW ...] [--apply]  (Classic textlist expects root Hmi.TextGraphicList.TextList*, NOT Hmi.Globalization.TextList; use textlist-classic to generate. (creates, or overrides the object with the same name; the dry run says which. --replace rewrites the XML first, e.g. to copy under a new name. connection --apply needs --force: a rejected connection import crashes the Portal)`
 - `delete-hmi-object --kind textlist|cycle|connection --name X [--device X] [--apply]  (opposite of import-hmi-object)`
+- `hmi-property-report [--xml-dir DIR] [--screen NAME] [--device X] [--plc X]  (WinCC Classic per-property bindings report with PLC tag/DB propagation, events, alarms, text lists, coveragePct and unresolvedRefs; with --xml-dir runs offline in ring 0 with no Portal needed)`
 - `list-screen-items --screen "Folder/Sub/Screen" [--device X] [--like P] [--group] [--include-groups]  (one object per line: name, type, x, y, w, h, tag — 150 objects take 7 KB, against 800 KB of screen XML. Also returns `groups` (Hmi.Screen.Group containers) and `groupCount`; pass --include-groups to merge group containers into `items` and `count`. --group clusters by equipment read from the tag name and returns each `region` for copy-screen-items)`
 - `audit-screen [--screen "Folder/Sub/Screen"] [--device X] [--max N] [--file F.json] [--tags T.json] [--popups DIR] [--index FILE] [--report matrix] [--complete-tags] [--collect-dependencies] [--out-dir DIR] [--budget] [--profile TP1900] [--events] [--owner PREFIX] [--allow-shared PATTERN]  (compares the tag of each screen object against the HMI's own tags: tags that do not exist, and tags with no equipment code (the editor's `tag1` placeholder). Without --screen it scans the WHOLE device — one export per screen. `audit` shape: checks with ok/findings/detail and `scanned`. A PLC tag comes out as `skipped`: the classic HMI tag exposes only Name and the table's SimaticML carries only the Connection. With --file: offline lint of an export-unified-screen document against docs/BOAS-TELAS.md S1-S7 (resolution, zones, grid/overlap/margin/faceplate pitch, grey palette, counter names, faceplate type/size/interface, tags), no Portal, exit 1 on any finding; --tags = the list-unified-tags JSON, without it S7 is skipped)`
 - `set-screen-items --screen "Folder/Sub/Screen" [--set "Name:x=530,y=356,enabled=false"] [--set-slot "Obj:ProcessValue=TAG|VisibilityTag=TAG|AppearanceTag=TAG|event:CLEAR|event:SET_PARAM:Param=Val"] [--insert-rect "Rect:x=0,y=0,w=100,h=40,backColor=#C0C0C0"] [--tags DIR_OR_XML] [--remove Name] [--rename Old=New] [--plan FILE] [--strict] [--rename-from-tag] [--group NAME=x,y,w,h] [--device X] [--force] [--apply]  (all repeatable, one export and one import for N edits — importing a screen takes 20-170 s. --set moves/resizes (x,y,w,h in any order); --remove deletes; --rename gives a self-descriptive name instead of the editor's counter (Switch_18 → BF-01-EC-01_CMD_LIGA); --rename-from-tag applies that to the whole screen, taking the name from the tag itself starting at the first equipment code (an object WITHOUT a tag keeps the editor's name: naming it would be guesswork; idempotent, and whatever fails goes to `skippedRename` with its error); --group collects the objects FULLY contained in the region into an Hmi.Screen.Group, without changing the geometry (the coordinates of the children are absolute). Fixed order: set, remove, rename, group. A name that is missing goes to `missing` and the others carry on; a name repeated on the screen is an error)`
@@ -224,6 +225,8 @@
 - `free-memory [--bytes N] [--from B] [--count K]  (free gaps in %M memory; length -1 = to the end)`
 - `list-db-members --db X [--path A.B] [--depth N] [--offsets]  (members of a DB below --path, native structs and UDT instances expanded, `path : type = start`; --depth N stops N levels down and the cut node says how many members it has; a wrong --path lists the children where it stopped; --offsets returns structured rows with byte/bit offsets and retain/SetPoint metadata from SimaticML on Standard non-optimized DBs, and a clear note when an Optimized DB exposes no fixed offsets)`
 - `db-snapshot-diff --file F.xml [--path P] [--only-changed]  (ring 0, no Portal needed: parses a SimaticML DB snapshot XML exported by db-snapshot and diffs start values against snapshot/actual values into {file, totalMembers, withSnapshot, changedCount, members}; handles nested structs, expanded UDTs and Subelement entries; --path filters to a subtree; --only-changed returns only differing members)`
+- `snapshot-create [--dir DIR] [--manifest FILE] [--out-dir DIR] [--prior FILE] [--project NAME] [--author NAME] [--revision REV] [--device X] [--plc X]  (incremental export snapshot with normalized SHA-256 hashes, mutatedDuringRead detection and snapshot.json manifest; with --dir runs offline in ring 0 with no Portal needed)`
+- `snapshot-diff --base BASE.json --target TARGET.json  (ring 0, no Portal needed: reproducible diff between two tia-snapshot/v1 manifests reporting added, removed, modified and unchanged items)`
 
 ## structure
 - `create-folder --path A/B [--path C/D ...] [--tags|--types] [--apply]  (repeating --path creates the whole tree in one attach; '\/' puts a slash inside the folder name: "1. I\/OS/QA-01")`

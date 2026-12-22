@@ -11,20 +11,20 @@
 <!--   L106     13B  7. Dados -->
 <!--   L108    422B  7.1 Licença definitiva: uma ativação, depois nenhuma conexão -->
 <!--   L115    932B  7.2 Ativação: uma única requisição -->
-<!--   L127    1.0K  7.3 Dados do cadastro de avaliação -->
-<!--   L145    938B  7.4 Dados da compra -->
-<!--   L157    441B  7.5 Operadores e tratamento fora do Brasil -->
-<!--   L164    364B  7.6 O que nunca sai da máquina do Licenciado -->
-<!--   L170    430B  7.7 Direitos do titular -->
-<!--   L177    698B  7.8 Relatório de atrito (opcional) -->
-<!--   L187    328B  8. Suporte e atualizações -->
-<!--   L193    160B  9. Rescisão -->
-<!--   L198    108B  10. Foro -->
+<!--   L127    1.6K  7.3 Dados do cadastro de avaliação -->
+<!--   L152    938B  7.4 Dados da compra -->
+<!--   L164    441B  7.5 Operadores e tratamento fora do Brasil -->
+<!--   L171    364B  7.6 O que nunca sai da máquina do Licenciado -->
+<!--   L177    430B  7.7 Direitos do titular -->
+<!--   L184    698B  7.8 Relatório de atrito (opcional) -->
+<!--   L194    328B  8. Suporte e atualizações -->
+<!--   L200    160B  9. Rescisão -->
+<!--   L205    108B  10. Foro -->
 <!-- ======================= END NAV INDEX ======================= -->
 
 # Contrato de licença de uso: Tia-Portal-CLI
 
-**Versão 2026-12.2.** Esta é a versão deste contrato que o Licenciado aceita no momento da compra.
+**Versão 2026-12.3.** Esta é a versão deste contrato que o Licenciado aceita no momento da compra.
 
 **Licenciante:** START Automação Industrial Ltda, CNPJ 67.756.261/0001-07, Rua Francisco Hilário Rebelo, 52,
 Ponte Grande, Lages/SC, CEP 88523-474.
@@ -136,11 +136,18 @@ Licenciante registra, desse cadastro:
 | número de série da licença de avaliação | ligar o cadastro à licença entregue |
 | data e hora do cadastro e da ativação | delimitar o período gratuito |
 | endereço IP de origem | conter abuso automatizado do cadastro |
+| idioma da página do cadastro | enviar as mensagens de acompanhamento no idioma usado no pedido |
+| resposta e comentário sobre o teste (quando enviados) | dar suporte e melhorar o Software |
 
-A finalidade é exclusivamente impedir o uso repetido do período gratuito e conter abuso (base legal:
-legítimo interesse, art. 7º, IX, da Lei 13.709/2018). Esses dados não são usados para publicidade nem
-compartilhados com terceiros. **O endereço IP é apagado automaticamente após 90 dias**, por
-rotina diária do próprio sistema. Os demais dados são mantidos enquanto durar a finalidade acima.
+A finalidade é impedir o uso repetido do período gratuito, conter abuso e acompanhar a avaliação
+(base legal: legítimo interesse, art. 7º, IX, da Lei 13.709/2018). Para acompanhar a avaliação, o
+Licenciante pode enviar ao e-mail cadastrado até duas mensagens por avaliação: uma de ajuda com a
+instalação e uma perto do fim do teste, com pedido de opinião e o endereço de compra. Toda mensagem
+traz um link para não receber mais, e as respostas são usadas apenas para dar suporte e melhorar o
+Software. Esta regra vale para os cadastros feitos a partir desta versão. Fora isso, esses dados
+não são usados para publicidade nem compartilhados com terceiros. **O endereço IP é apagado
+automaticamente após 90 dias**, por rotina diária do próprio sistema. Os demais dados são mantidos
+enquanto durar a finalidade acima.
 
 ### 7.4 Dados da compra
 

@@ -8,16 +8,16 @@ allowed-tools: Bash(tia diag:*) Bash(tia capabilities:*)
 
 <!-- ====================== BEGIN NAV INDEX ====================== -->
 <!-- NAV INDEX — auto-generated symbol map (refresh via the navindex skill: https://github.com/Codyte/navindex) -->
-<!--   L15     303B  tia — TIA Portal Openness CLI -->
+<!--   L15     292B  tia — TIA Portal Openness CLI -->
 <!--   L21     739B  Families -->
-<!--   L28     599B  Invariants -->
-<!--   L36     712B  Feedback loop (`tia feedback`) -->
+<!--   L28     572B  Invariants -->
+<!--   L36     762B  Feedback loop (`tia feedback`) -->
 <!-- ======================= END NAV INDEX ======================= -->
 
 # tia — TIA Portal Openness CLI
 
-Start: `tia diag --brief` (Ring 0; returns `version`, `portals`, `license`, `readyWorkers`, `home`).
-Call `tia` on PATH or `pwsh "$env:TIA_CLI_HOME\scripts\tia.ps1"` — never `tia.exe`.
+Start: `tia diag --brief` (Ring 0: `version`, `portals`, `license`, `readyWorkers`, `home`).
+Call `tia` on PATH or `pwsh "$env:TIA_CLI_HOME\scripts\tia.ps1"`, never `tia.exe`.
 Manual: `AGENTS.md`, `references/agent-guide.md` (`Get-Content` + `NAV INDEX`).
 
 ## Families
@@ -30,12 +30,12 @@ Manual: `AGENTS.md`, `references/agent-guide.md` (`Get-Content` + `NAV INDEX`).
 ## Invariants
 
 - Dry-run default; check ring & authorized task scope before `next`/`--apply`. Never parallelize Ring 1.
-- PowerShell: `--select 'version,runtimeCompatible'`. Two-phase: `--atomic` then separate `compile` + `save-project` + `audit`.
+- PowerShell: `--select 'version,runtimeCompatible'`. Two-phase: `--atomic` then `compile`+`save-project`+`audit`.
 - States: `preview` -> `rehearsed` -> `applied in memory` -> `compiled` -> `saved locally` -> `checked-in`.
-- Classic/Comfort HMI: `docs/examples/receitas/8-wincc-classic.steps` (WinCC Classic). Docs: `references/agent-guide.md`, `docs/VERBS.md`, `docs/OPERACAO.md`, `docs/LIMITES.md`, `references/installation.md`.
+- WinCC Classic/Comfort: `docs/examples/receitas/8-wincc-classic.steps`. Docs: `references/agent-guide.md`, `docs/VERBS.md`, `docs/OPERACAO.md`, `docs/LIMITES.md`, `references/installation.md`.
 
 <!-- BEGIN START-CLI FEEDBACK -->
 ## Feedback loop (`tia feedback`)
 
-Log real CLI bugs, gaps, and workarounds in `workspace/feedback.md` while working, never agent typos, never interrupting. At the end of a block offer to send. When the user asks to send feedback (also from the trial e-mail): run `tia feedback --draft`, read the draft, drop false positives, add the user's own opinion in `## O`, then run `tia feedback --file workspace/feedback.md --archive --apply`. The request is the approval, unless the user asked to read it first: then show the preview text and wait. For one remark use `tia feedback --note "..."`. Never invent an opinion for the user; ask for it in one short question if they gave none.
+Log real CLI bugs, gaps, and workarounds in `workspace/feedback.md` while working, never agent typos, never interrupting. At the end of a block offer to send. When the user asks to send feedback (also from the trial e-mail): run `tia feedback --draft --apply` (or `--draft` alone to preview read-only), read the draft, drop false positives, add the user's own opinion in `## O`, then run `tia feedback --file workspace/feedback.md --archive --apply`. The request is the approval, unless the user asked to read it first: then show the preview text and wait. For one remark use `tia feedback --note "..."`. Never invent an opinion for the user; ask for it in one short question if they gave none.
 <!-- END START-CLI FEEDBACK -->

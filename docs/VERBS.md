@@ -1,9 +1,9 @@
 <!-- ====================== BEGIN NAV INDEX ====================== -->
 <!-- NAV INDEX — auto-generated symbol map (refresh via the navindex skill: https://github.com/Codyte/navindex) -->
 <!--   L35     360B  Verbos do `tia` (gerado por `scripts/gen-verbs.ps1` — nao editar a mao) -->
-<!--   L39     538B  help -->
+<!--   L39     689B  help -->
 <!--   L42     657B  env -->
-<!--   L45     410B  licenses -->
+<!--   L45     479B  licenses -->
 <!--   L48     414B  kb -->
 <!--   L51     461B  changelog -->
 <!--   L54     431B  capabilities -->
@@ -37,13 +37,13 @@
 `tia <verb> [--plc NAME] [--portal PROJECT_OR_PID] [--apply] [--confirm yes|no]  (--portal required if more than one TIA Portal is open; --confirm answers the dialog the Portal raises mid-call — default 'no' declines, and every dialog answered comes back in the 'dialogs' field)`
 
 ## help
-- `help [<verb>] [--json] [--example] [--schema]  (just the --help line of that verb — the whole dump is 78 KB in one long line per verb, which greps badly. `tia --help <verb>` is the same thing. --json returns a compact <=9.5 KB JSON catalog of all verbs grouped by category, or for <verb> a compact <2 KB contract with flags/example; --example prints a minimal, copy-pasteable JSON spec and command example; --schema returns a compact <2 KB JSON input schema for <verb> or, without <verb>, the index of JSON/manifest verbs)`
+- `help [<verb>] [--json] [--example] [--schema] [--search Q] [--max N] [--ring 0|1]  (just the --help line of that verb — the whole dump is 78 KB in one long line per verb, which greps badly. `tia --help <verb>` is the same thing. --json returns a compact <=9.5 KB JSON catalog of all verbs grouped by category, or for <verb> a compact <2 KB contract with flags/example; --example prints a minimal, copy-pasteable JSON spec and command example; --schema returns a compact <2 KB JSON input schema for <verb> or, without <verb>, the index of JSON/manifest verbs; --search Q runs semantic/keyword PT/EN verb search returning top --max matches, optionally filtered by --ring 0|1)`
 
 ## env
 - `env  (ring 0, no Portal needed: what is on this machine — TIA Portal running, products and options installed, sessions already attached; `setup.units` lists every Siemens setup unit (products, options such as STARTDRIVE-G120, HSPs, updates) from the newest Setup Inventory_*.xml as `NAME RELEASE INSTALL-DATE`, newest install first: the 15 newest plus `unitsTotal`, all with --full. Also flags concurrentOpennessClients when Eigen / AlmService / almgui are running. Does NOT attach — it does not cost the ~7 s of the attach, does not open the authorization dialog, does not consume the single Openness session and runs with no project open)`
 
 ## licenses
-- `licenses [--like X]  (ring 0, no Portal needed: the Automation License Manager inventory, read-only. --like filters by key name, product or family and answers why a verb failed with LicenseNotFoundException: no key, an expired trial, or a key held elsewhere. Without --like: problems + product names; --full lists every key. heldBy names who holds a floating key; serial numbers are left out)`
+- `licenses [--like X] [--limit N]  (ring 0, no Portal needed: the Automation License Manager inventory, read-only. --like filters by key name, product or family and answers why a verb failed with LicenseNotFoundException: no key, an expired trial, or a key held elsewhere. Without --like: problems + product names (bounded <= 9.5 KB in agent hosts; --limit N caps items; --full lists every key). heldBy names who holds a floating key; serial numbers are left out)`
 
 ## kb
 - `kb <file>  (ring 0, no Portal needed: the plain text of a knowledge-base file the commercial zip ships sealed (first line `tia-kb1 ...`: docs/LIMITES.md, docs/study-map.json, docs/error-map.json, docs/topicos/). Opens only under a valid tia.lic carrying this machine's content key, else the license error with exit 2; a plain file is refused. tia-help.py --study/--error call it; add --full past 60 KB)`

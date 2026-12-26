@@ -10,7 +10,7 @@
 <!--   L57      10K  diag -->
 <!--   L81     494B  init -->
 <!--   L84     392B  update -->
-<!--   L87     2.5K  session -->
+<!--   L87     3.1K  session -->
 <!--   L100     35K  read -->
 <!--   L231    2.6K  structure -->
 <!--   L246     14K  hardware -->
@@ -85,10 +85,10 @@
 - `update [--check] [--apply] [--source auto|site|github|git] [--file PATH] [--timeout SEC]  (ring 0, no Portal needed: checks for a newer Tia-Portal-CLI release: newest of site latest.json and GitHub Releases, or git in source checkouts; dry-run by default; --apply verifies SHA-256, updates files preserving tia.lic/workspace, and runs init.ps1; also aliased as 'tia --update')`
 
 ## session
-- `open-project --file X.ap21 [--no-ui] [--allow-multiuser-dialog] [--user U [--kind project|global] --password-env VAR | --password P]  (--user answers the UMAC question of a protected project, and umac.asked says whether it was really asked; without it a protected project refuses to open, exit 4, naming the missing authorization; Multiuser .amc19/.amc20/.amc21 local sessions are guarded unless --allow-multiuser-dialog is passed)`
+- `open-project --file X.ap21 [--no-ui] [--allow-multiuser-dialog] [--user U [--kind project|global] --password-env VAR | --password P]  (--user answers the UMAC question of a protected project, and umac.asked says whether it was really asked; without it a protected project refuses to open, exit 4, naming the missing authorization; Multiuser .amc19/.amc20/.amc21 local sessions are guarded unless --allow-multiuser-dialog is passed; --no-ui starts a headless Portal that cannot be attached from another process, so the shim runs it in the daemon (started on demand) where later calls reuse it; outside the daemon it is disposed when the call ends, with note + persisted:false)`
 - `create-project --dir D --name N [--no-ui] [--major N]  (--major picks the installed worker of that Portal major and starts its Portal; default: the open Portal's major, else the newest)`
 - `save-project`
-- `close-project [--save]`
+- `close-project [--save] [--keep-portal]  (closes the project; a Portal tia itself started (open-project/create-project/open-session, tracked by PID + start time) is then closed too, so no orphan Siemens.Automation.Portal stays; a Portal the user opened is never touched; --keep-portal leaves an owned one open; JSON: closedProject, disposedPortal, ownedPid, portalAction)`
 - `delete-project --dir D [--apply]  (removes a disposable ZZ_TESTE_* project in one call: closes it unsaved in any Portal that has it open, then deletes the folder D and its D.backup sibling. Any other name is refused before the disk is touched, --force included, so the protected fixtures ZZ_F53_V21/ZZ_UMAC_V21 are never deleted. A file or folder still held fails naming the holding process and pid; no Portal needed)`
 - `save-project-as --dir D [--apply]  (Save As of the open project. D is the NEW project folder, not a parent, and its name becomes the project name. It MOVES THE SESSION to the copy - every verb after this one writes there. archive-project is the other one: it leaves a .zapXX and the session stays where it was)`
 - `save-library-as --file LIB.al2x --dir D [--apply]  (Save As of a user global library. D is the NEW library folder and its name becomes the library name. The copy comes out open (.al2x), not archived, and the session follows it; a system library has no SaveAs)`

@@ -9,22 +9,22 @@
 <!--   L81     1.1K  5. Responsabilidade técnica -->
 <!--   L100    357B  6. Garantia e limitação de responsabilidade -->
 <!--   L106     13B  7. Dados -->
-<!--   L108    422B  7.1 Licença definitiva: uma ativação, depois nenhuma conexão -->
-<!--   L115    932B  7.2 Ativação: uma única requisição -->
-<!--   L127    1.6K  7.3 Dados do cadastro de avaliação -->
-<!--   L152    938B  7.4 Dados da compra -->
-<!--   L164    441B  7.5 Operadores e tratamento fora do Brasil -->
-<!--   L171    364B  7.6 O que nunca sai da máquina do Licenciado -->
-<!--   L177    430B  7.7 Direitos do titular -->
-<!--   L184    698B  7.8 Relatório de atrito (opcional) -->
-<!--   L194    328B  8. Suporte e atualizações -->
-<!--   L200    160B  9. Rescisão -->
-<!--   L205    108B  10. Foro -->
+<!--   L108    837B  7.1 Licença definitiva: ativação única e funcionamento offline -->
+<!--   L112    932B  7.2 Ativação: uma única requisição -->
+<!--   L124    1.6K  7.3 Dados do cadastro de avaliação -->
+<!--   L149    938B  7.4 Dados da compra -->
+<!--   L161    441B  7.5 Operadores e tratamento fora do Brasil -->
+<!--   L168    364B  7.6 O que nunca sai da máquina do Licenciado -->
+<!--   L174    430B  7.7 Direitos do titular -->
+<!--   L181    698B  7.8 Relatório de atrito (opcional) -->
+<!--   L191    690B  8. Suporte e atualizações -->
+<!--   L195    160B  9. Rescisão -->
+<!--   L200    108B  10. Foro -->
 <!-- ======================= END NAV INDEX ======================= -->
 
 # Contrato de licença de uso: Tia-Portal-CLI
 
-**Versão 2026-12.3.** Esta é a versão deste contrato que o Licenciado aceita no momento da compra.
+**Versão 2026-12.4.** Esta é a versão deste contrato que o Licenciado aceita no momento da compra.
 
 **Licenciante:** START Automação Industrial Ltda, CNPJ 67.756.261/0001-07, Rua Francisco Hilário Rebelo, 52,
 Ponte Grande, Lages/SC, CEP 88523-474.
@@ -105,12 +105,9 @@ licença. O Licenciante não responde por lucros cessantes, parada de produção
 
 ## 7. Dados
 
-### 7.1 Licença definitiva: uma ativação, depois nenhuma conexão
+### 7.1 Licença definitiva: ativação única e funcionamento offline
 
-A licença definitiva é ativada **uma única vez** pela internet, conforme a seção 7.2, e depois não
-envia dado algum ao Licenciante. A validação passa a ser feita na máquina do Licenciado, por
-conferência de assinaturas digitais, sem requisição de rede. Licença emitida para um `machineId`
-informado pelo Licenciado dispensa a ativação.
+A licença definitiva é ativada **uma única vez** pela internet, conforme a seção 7.2. Depois da ativação, o Software funciona sem internet: a validação da licença é feita na máquina do Licenciado, por conferência de assinaturas digitais. Quando houver conexão, o Software pode verificar periodicamente a lista de revogação assinada (`revoked.json`), mantida em cache local; essa verificação apenas baixa a lista e não envia dado do Licenciado. Atualizações (`update --apply`) e o relatório de atrito opcional (`feedback --apply`) só ocorrem quando o Licenciado os executa explicitamente. Nenhum conteúdo de projeto e nenhuma telemetria saem da máquina. Licença emitida para um `machineId` informado pelo Licenciado dispensa a ativação.
 
 ### 7.2 Ativação: uma única requisição
 
@@ -193,9 +190,7 @@ por ação explícita do Licenciado.
 
 ## 8. Suporte e atualizações
 
-Durante a validade da licença, o Licenciado recebe sem custo adicional as atualizações publicadas pelo
-Licenciante, entregues como um novo pacote. O arquivo `tia.lic` continua válido na mesma máquina. Prazo de
-resposta e canal de suporte seguem a proposta comercial aceita pelo Licenciado.
+A licença definitiva é **perpétua** para o Software adquirido: continua funcionando indefinidamente após a ativação. Estão incluídos **12 meses de atualizações**, contados da data da compra, sem custo adicional: as atualizações publicadas pelo Licenciante, entregues como um novo pacote. Após os 12 meses, o Software continua funcionando, sem prazo, na última versão obtida; a renovação de manutenção para receber novas atualizações é opcional, contratada em separado e nunca obrigatória. O arquivo `tia.lic` continua válido na mesma máquina. Prazo de resposta e canal de suporte seguem a proposta comercial aceita pelo Licenciado.
 
 ## 9. Rescisão
 
